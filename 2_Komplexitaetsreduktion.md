@@ -25,7 +25,7 @@ Ein Problem der klassischen Integer-Quantisierung: Sie geht von einer **gleichm�
 
 **NF4** löst dieses Problem: Die Quantisierungsstufen werden so gewählt, dass jeder "Bin" die gleiche Wahrscheinlichkeitsmasse der Normalverteilung abdeckt. Das bedeutet eine höhere Auflösung nahe Null (wo die meisten Gewichte liegen) und eine geringere an den Rändern. NF4 ist damit **informationstheoretisch optimal** für normalverteilte Daten. [[2]](#quellen)
 
-Zusätzlich nutzt **QLoRA** sogenannte **Double Quantization**: Da auch die Skalierungsfaktoren $S$ selbst Speicher benötigen, werden diese ebenfalls quantisiert (z.B. von FP32 auf FP8). Dies spart bei großen Modellen nochmals signifikant Speicher. [[3]](#quellen)
+**Double Quantization** geht noch einen Schritt weiter: Da auch die Skalierungsfaktoren $S$ selbst Speicher benötigen, werden diese ebenfalls quantisiert (z.B. von FP32 auf FP8). Dies spart bei großen Modellen nochmals signifikant Speicher. [[3]](#quellen)
 
 ### Post-Training (PTQ) vs. Quantization-Aware Training (QAT)
 
@@ -42,9 +42,9 @@ Ein Modell komplett neuzutrainieren ("Full Fine-Tuning") ist extrem teuer, da f�
 
 $$W' = W + \Delta W = W + B \cdot A$$
 
-*   $W \in \mathbb{R}^{d \times k}$: Die **eingefrorene** Original-Matrix des Basismodells.
-*   $B \in \mathbb{R}^{d \times r}$ und $A \in \mathbb{R}^{r \times k}$: Die trainierbaren Adapter-Matrizen.
-*   $r$ ist der **Rang**, wobei $r \ll \min(d, k)$.
+*   W ∈ ℝ<sup>d×k</sup>: Die **eingefrorene** Original-Matrix des Basismodells.
+*   B ∈ ℝ<sup>d×r</sup> und A ∈ ℝ<sup>r×k</sup>: Die trainierbaren Adapter-Matrizen.
+*   r ist der **Rang**, wobei r ≪ min(d, k).
 
 ### Rechenbeispiel
 
