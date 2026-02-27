@@ -29,7 +29,7 @@ Ein **Foundation Model** nach dem Pre-Training ist nur eine "Next-Token-Predicti
     *   *Aber:* Das Modell befolgt Anweisungen ohne Rücksicht auf Sicherheit oder menschliche Werte — auch schädliche Anfragen werden erfüllt.
 3.  **Reward Modeling + RLHF → Aligned Assistant:** Um das Modell nicht nur fähig, sondern auch wertekonform zu machen, folgt ein weiterer Schritt: [[8]](#quellen)
     *   **Reward Modeling:** Das Modell generiert mehrere Antworten auf einen Prompt. Menschen bewerten diese per Ranking. Daraus wird ein **Belohnungsmodell** trainiert, das lernt, was Menschen bevorzugen.
-    *   **RLHF (Reinforcement Learning from Human Feedback):** Das Sprachmodell wird mittels Reinforcement Learning (z.B. PPO-Algorithmus) optimiert, um die Bewertung des Belohnungsmodells zu maximieren. Das Ergebnis: Das Modell lernt, Antworten zu bevorzugen, die von Menschen als hilfreich, ehrlich und harmlos bewertet werden. [[9]](#quellen)
+    *   **RLHF (Reinforcement Learning from Human Feedback):** Das Sprachmodell wird mittels Reinforcement Learning (z.B. PPO-Algorithmus) optimiert, um die Bewertung des Belohnungsmodells zu maximieren. Das Ergebnis: Das Modell wird hilfsbereiter, wahrhaftiger und weniger toxisch. [[8]](#quellen)
 
 Diese Schritte transformieren LLMs von reinen Textgeneratoren zu den heute bekannten Chatbots und Assistenten.
 
@@ -59,4 +59,3 @@ Hier öffnet sich die Nische für **Small Language Models (SLMs)**: Modelle mit 
 6. AI, LLMs and Data Protection — Irish Data Protection Commission (DPC). https://www.dataprotection.ie/en/dpc-guidance/blogs/AI-LLMs-and-Data-Protection
 7. Small language models vs. large language models — Invisible Technologies. https://invisibletech.ai/blog/how-small-language-models-can-outperform-llms
 8. Ouyang et al. (2022): Training language models to follow instructions with human feedback — arXiv. https://arxiv.org/abs/2203.02155
-9. Illustrating Reinforcement Learning from Human Feedback (RLHF) — Hugging Face. https://huggingface.co/blog/rlhf
